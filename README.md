@@ -1,5 +1,11 @@
 # 🔌 IoT Lab
 
+![Python](https://img.shields.io/badge/Python-3.9%2B-3776AB?logo=python&logoColor=white)
+![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-C51A4A?logo=raspberrypi&logoColor=white)
+![MQTT](https://img.shields.io/badge/MQTT-660066?logo=mqtt&logoColor=white)
+![Licencia MIT](https://img.shields.io/badge/Licencia-MIT-22C55E)
+![PRs bienvenidos](https://img.shields.io/badge/PRs-bienvenidos-38BDF8)
+
 Colección de proyectos de **Internet de las Cosas (IoT)** con Raspberry Pi y Python: sensores,
 actuadores y envío de datos a la nube. Cada proyecto vive en su carpeta, con su propio script,
 su README (materiales, conexión de pines y cómo ejecutarlo) y sus dependencias.
@@ -55,3 +61,11 @@ Nunca escribas claves dentro del código. Los proyectos que usan servicios en la
 2. Dentro pon `main.py`, `requirements.txt` y un `README.md` con materiales, conexión y ejecución.
 3. Añade un modo `--simulate` para poder probarlo sin hardware.
 4. Agrégalo a la tabla de este README.
+
+## 🤝 Contribuir
+
+¿Tienes un proyecto IoT para sumar? Lee la [guía para contribuir](CONTRIBUTING.md). Los issues y pull requests son bienvenidos.
+
+## 📄 Licencia
+
+[MIT](LICENSE) © 2026 Eddy Moya
