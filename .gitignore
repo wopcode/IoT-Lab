@@ -1,0 +1,14 @@
+# python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+env/
+
+# claves y configuración local
+.env
+*.env.local
+
+# datos generados por los proyectos
+*.csv
+*.log
